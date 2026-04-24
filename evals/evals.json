@@ -1,0 +1,41 @@
+{
+  "skill_name": "kimi-web-search",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我写个脚本调用 Kimi 的搜索 API 查一下最新的 React 19 特性",
+      "expected_output": "提供 Kimi Search API 的调用方式，包括端点、认证、请求体格式",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我想用 Node.js 搭一个 MCP 服务器，让 Claude 能搜索网页，类似 kimi-search-mcp 那种",
+      "expected_output": "提供完整的 MCP 服务器构建方案，使用 Kimi Search API",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "写一个 fetch 网页内容的函数，先用 Kimi 的服务，不行就自己 HTTP GET 然后解析 HTML",
+      "expected_output": "提供双策略的网页获取实现：Kimi Fetch API + 回退到直接 HTTP GET + HTML 文本提取",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "kimi-search-mcp 的批量搜索是怎么实现的？为什么最多只能 5 个查询？",
+      "expected_output": "解释串行执行的设计原理、数量限制原因、结果合并方式",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "怎么用 curl 调用 Kimi 的 fetch 接口获取 https://example.com 的内容？",
+      "expected_output": "提供完整的 curl 命令示例，包括请求头、请求体",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "帮我写一个 Python 脚本，批量搜索 3 个关键词，然后获取每个结果的第一个链接内容",
+      "expected_output": "结合批量搜索和批量获取的实现方案",
+      "files": []
+    }
+  ]
+}

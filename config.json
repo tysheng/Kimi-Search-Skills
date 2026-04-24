@@ -1,0 +1,7 @@
+{
+  "api_key": "sk-kimi-xxx",
+  "search_url": "https://api.kimi.com/coding/v1/search",
+  "fetch_url": "https://api.kimi.com/coding/v1/fetch",
+  "timeout_seconds": 30,
+  "user_agent": "KimiSearchMCP/1.0"
+}

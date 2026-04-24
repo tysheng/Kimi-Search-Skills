@@ -1,0 +1,22 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Build outputs
+/target/
+/build/
+/out/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
